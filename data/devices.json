@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-30T00:54:57",
+  "devices": [
+    {
+      "mac": "24B231E66D6A",
+      "baseName": "soundcore V20i",
+      "suffix": "yellow",
+      "desiredName": "soundcore V20i_yellow",
+      "notes": "V20i yellow unit"
+    },
+    {
+      "mac": "90EF4AD2ED0E",
+      "baseName": "soundcore V20i",
+      "suffix": "green",
+      "desiredName": "soundcore V20i_green",
+      "notes": "V20i green unit"
+    },
+    {
+      "mac": "24B231E6DD84",
+      "baseName": "soundcore V20i",
+      "suffix": "red",
+      "desiredName": "soundcore V20i_red",
+      "notes": "V20i red unit"
+    },
+    {
+      "mac": "24B231E66A68",
+      "baseName": "soundcore V20i",
+      "suffix": "blue",
+      "desiredName": "soundcore V20i_blue",
+      "notes": "V20i blue unit"
+    }
+  ]
+}
